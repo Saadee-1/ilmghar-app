@@ -1,9 +1,9 @@
 # Ilmghar · علم گھر
 
-Free Android app for Class 10 science (KPK textbooks): narrated drawn lectures, quizzes and exercises in English,
+Free Android app for Class 10 science and maths (KPK textbooks): narrated drawn lectures, quizzes and exercises in English,
 Roman Urdu and Urdu. The lessons work without internet. It is a family project, not made by or for any textbook board.
 
-## [Download the app](https://github.com/Saadee-1/ilmghar-app/releases/latest/download/Ilmghar.apk) (137 MB)
+## [Download the app](https://github.com/Saadee-1/ilmghar-app/releases/latest/download/Ilmghar.apk) (162 MB)
 
 1. Tap **Download the app** above and wait for it to finish.
 2. Open the downloaded file. If the phone asks, allow your browser to install apps, then tap **Install**.
