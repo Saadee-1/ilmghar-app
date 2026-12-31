@@ -7,12 +7,12 @@ Roman Urdu and Urdu. The lessons work without internet. It is a family project, 
 
 1. Tap **Download the app** above and wait for it to finish.
 2. Open the downloaded file. If the phone asks, allow your browser to install apps, then tap **Install**.
-3. Type your name and Gmail once. The teacher who runs the app can see them.
+3. Read the terms and privacy policy and tap **Agree**. Then type your name and Gmail once. The teacher who runs the app can see them.
 4. The chat helper, Affra, needs internet and a code from the teacher.
 
 ## Roman Urdu
 
 1. Upar **Download the app** dabao aur download mukammal hone do.
 2. File kholo. Phone pooche to apne browser ko app install karne ki ijazat do, phir **Install** dabao.
-3. Apna naam aur Gmail ek dafa likho. Teacher inhein dekh sakta hai.
+3. Sharait aur privacy parh kar **Agree** dabao. Phir apna naam aur Gmail ek dafa likho. Teacher inhein dekh sakta hai.
 4. Affra (chat) ke liye internet aur teacher ka code chahiye.
